@@ -2,5 +2,6 @@
 # (this .github repo is the account-wide default; a repo-local FUNDING.yml overrides it)
 github: davnozdu
 
-# PayPal is not a native FUNDING.yml platform — it goes into `custom` (max 4 URLs, quoted).
-# custom: ["https://paypal.me/PLACEHOLDER"]
+# PayPal / other links: FUNDING.yml has no native PayPal key — `custom` takes up to 4
+# full https URLs. Quote them when the array contains a colon.
+custom: ["https://paypal.me/davnozdu"]

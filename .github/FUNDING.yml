@@ -1,0 +1,6 @@
+# Sponsor button for every repository under github.com/davnozdu
+# (this .github repo is the account-wide default; a repo-local FUNDING.yml overrides it)
+github: davnozdu
+
+# PayPal is not a native FUNDING.yml platform — it goes into `custom` (max 4 URLs, quoted).
+# custom: ["https://paypal.me/PLACEHOLDER"]

@@ -2,6 +2,5 @@
 # (this .github repo is the account-wide default; a repo-local FUNDING.yml overrides it)
 github: davnozdu
 
-# PayPal / other links: FUNDING.yml has no native PayPal key — `custom` takes up to 4
-# full https URLs. Quote them when the array contains a colon.
-custom: ["https://paypal.me/davnozdu"]
+# PayPal / ЮMoney have no native keys — `custom` takes up to 4 full https URLs.
+custom: ["https://paypal.me/davnozdu", "https://yoomoney.ru/to/41001241988579"]
